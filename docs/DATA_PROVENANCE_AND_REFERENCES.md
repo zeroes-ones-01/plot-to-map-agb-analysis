@@ -155,3 +155,19 @@ Until the outstanding provenance questions have been resolved:
 - [ ] Record acquisition dates, source URLs and licence versions where available.
 - [ ] Decide which data and derived outputs can lawfully be included in public supplementary materials.
 - [ ] Review the final bibliography against publisher and package records.
+
+## EO College tutorial data access and attribution
+
+The Plot-to-Map tutorial materials used in this project were accessed through the EO College *Land in Focus – Forest Ecosystems* course.
+
+Course page:
+https://eo-college.org/courses/forest-monitoring/
+
+EO College-provided University of Jena data resource:
+https://cloud.uni-jena.de/s/wHR4Mk8ENZeXrDk
+
+The course identifies Martin Herold, Alvaro Lau Sarmiento and Arnan Araza, with assistance from Sarah Carter, as contributors to the Biomass Estimation lessons.
+
+This resource is recorded as the tutorial-data access location. It does not independently establish the original custodian, dataset-specific licence, or redistribution permissions for every file. File-level provenance and licensing should be established before redistributing the corresponding materials.
+
+The project is an independent educational replication and extension of the tutorial, not the original development of the Plot-to-Map workflow or its supplied datasets. See `docs/ATTRIBUTION_AND_ORIGINALITY.md`.
