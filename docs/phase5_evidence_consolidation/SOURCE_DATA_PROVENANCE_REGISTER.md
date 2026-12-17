@@ -67,3 +67,18 @@ These publications provide scholarly context for the workflow. They do not, by t
 ## 7. Recommended future evidence
 
 If source attribution becomes necessary, seek the original tutorial authors' dataset references, original data-provider records, archived source packages or an authoritative data custodian statement. Do not replace the current datasets merely because their provenance documentation is incomplete.
+## EO College tutorial data access and attribution
+
+The Plot-to-Map tutorial materials used in this project were accessed through the EO College Land in Focus – Forest Ecosystems course.
+
+Course page:
+https://eo-college.org/courses/forest-monitoring/
+
+EO College-provided University of Jena data resource:
+https://cloud.uni-jena.de/s/wHR4Mk8ENZeXrDk
+
+The course identifies Martin Herold, Alvaro Lau Sarmiento and Arnan Araza, with assistance from Sarah Carter, as contributors to the Biomass Estimation lessons.
+
+This resource is recorded as the tutorial-data access location. It does not independently establish the original custodian, dataset-specific licence, or redistribution permissions for every file. File-level provenance and licensing should be established before redistributing the corresponding materials.
+
+This project is an independent educational replication and extension of the tutorial, not the original development of the Plot-to-Map workflow or its supplied datasets. See `docs/ATTRIBUTION_AND_ORIGINALITY.md`.
