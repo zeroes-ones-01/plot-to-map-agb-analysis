@@ -59,6 +59,7 @@ See the provenance register for the distinction between methodological reference
 - [Phase 3–4 evidence synthesis](docs/phase5_evidence_consolidation/PHASE3_4_EVIDENCE_SYNTHESIS.md)
 - [Claims and limitations register](docs/phase5_evidence_consolidation/CLAIMS_AND_LIMITATIONS_REGISTER.md)
 - [Height-model transferability and sensitivity](docs/height_model_transferability_and_sensitivity.md)
+- [Research findings](docs/RESEARCH_FINDINGS.md)
 
 ## Attribution and originality
 
