@@ -1,0 +1,12 @@
+﻿/data/
+/results/
+**/backups/
+*.bak
+*.bak.*
+*.log
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+Thumbs.db
+Desktop.ini
